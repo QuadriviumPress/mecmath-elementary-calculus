@@ -39,7 +39,7 @@ npm run serve    # http://localhost:4000/mecmath-elementary-calculus/
 ## Deployment
 
 Pushes to `main` deploy to GitHub Pages at
-https://quadriviumpress.github.io/mecmath-elementary-calculus/
+https://quadriviumpress.com/mecmath-elementary-calculus/
 
 ## Attribution
 
